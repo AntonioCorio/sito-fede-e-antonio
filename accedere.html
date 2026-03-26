@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Moderno</title>
+    <link rel="stylesheet" href="style4.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <div class="login-card">
+        <h2>Bentornato</h2>
+        <p>Inserisci le tue credenziali per accedere</p>
+
+        <form id="loginForm">
+            <div class="input-group">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" id="email" placeholder="Email" required>
+            </div>
+            
+            <div class="input-group">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="password" placeholder="Password" required>
+            </div>
+
+            <div class="extra-options">
+                <label><input type="checkbox"> Ricordami</label>
+                <a href="#">Password dimenticata?</a>
+            </div>
+
+            <button type="submit" class="login-btn">Accedi</button>
+        </form>
+
+        <div class="footer-text">
+            Non hai un account? <a href="#">Registrati ora</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+body{
+    background-color: rgb(46, 44, 44);
+}
+.titolo{
+    text-align: center;
+    color: red;
+}
+.prima{
+    width: 500px;
+}
+.prima2{
+    width: 550px;
+    background-color: red;
+}
+.seconda{
+    width: 500px;
+}
+
+.seconda2{
+    width: 550px;
+    background-color: red;
+
+}
+.costruzione img{
+    width: 60%;
+    height: auto;
+}
+.costruzione{
+    color: whitesmoke;
+}
+.antonio{
+    padding: 40px;
+    padding-top: 20px;
+    margin: 10px;
+    background-color: yellow;
+    border-radius: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+.antonio2{
+    padding: 40px;
+    padding-top: 20px;
+    margin: 10px;
+    background-color: yellow;
+    border-radius: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
